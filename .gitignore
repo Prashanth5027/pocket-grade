@@ -1,0 +1,18 @@
+# Virtual environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# IDE & OS metadata
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary / generated LUT & preset runtime artifacts
+*.tmp
+*.bak
+
+# Large reference videos/screenshots (uncomment if you want to include them)
+reference/
